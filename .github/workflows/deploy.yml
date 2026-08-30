@@ -1,9 +1,11 @@
 name: deploy opensim 🚀
 
+# deploy automático desactivado por ahora — trabajo local hasta retomarlo.
+# para reactivarlo: descomentar el bloque `push` de abajo.
 on:
-    push:
-        branches:
-            - main
+    # push:
+    #     branches:
+    #         - main
     workflow_dispatch: # permite correrlo a mano desde la pestaña Actions
 
 jobs:
