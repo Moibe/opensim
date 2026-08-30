@@ -4,6 +4,12 @@ import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
+	server: {
+		port: 5390
+	},
+	preview: {
+		port: 5390
+	},
 	plugins: [
 		tailwindcss(),
 		sveltekit({
